@@ -1,0 +1,88 @@
+import type { FAQCategory } from '@/types/faq';
+
+export const FAQ_CATEGORIES: FAQCategory[] = [
+  {
+    id: 'general',
+    label: 'General',
+    items: [
+      { question: 'What is Akashbari Global Services (AGS)?', answer: 'AGS is a licensed study-abroad consultancy based in Bangladesh, established in 2022. We have offices in Banani (Head), Mirpur, Dhanmondi, and Sylhet. We have helped 500+ students secure placements at 40+ partner universities across 12 countries.' },
+      { question: 'Is AGS\'s counselling service free?', answer: 'Yes, absolutely. Our counselling and university selection service is 100% free of charge. We are compensated by our partner universities, so students never pay us for guidance.' },
+      { question: 'Which countries do you have expertise in?', answer: 'We specialise in UK, USA, Canada, Australia, New Zealand, Malaysia, Lithuania, Hungary, Italy, Malta, Cyprus, and China. Our visa success rates range from 80–95% across these destinations.' },
+      { question: 'How long does the whole process take?', answer: 'The timeline varies by destination. Malaysia/Cyprus can be completed in as little as 6–8 weeks. UK, Canada, and Australia typically take 4–6 months from initial counselling to departure. We recommend starting at least 6 months before your target intake.' },
+      { question: 'Do I need to visit your office in person?', answer: 'For students in Dhaka, in-person visits are recommended for document review. However, we also assist students across Bangladesh through WhatsApp, phone, and video calls. Our Sylhet office serves students in the north-east.' },
+      { question: 'What is the minimum age to apply through AGS?', answer: 'Most undergraduate programs require students to be at least 17–18 years old. Foundation programs may accept students from age 16. There is generally no maximum age restriction for international student visas.' },
+      { question: 'Can AGS help students who were previously rejected for a visa?', answer: 'Yes. We specialise in helping students with prior visa refusals. Our experienced visa team analyses the reasons for rejection and builds a stronger, more compelling application.' },
+      { question: 'What documents do I need to start my application?', answer: 'Initially, you need your SSC/HSC transcripts, passport (at least 1 year validity), IELTS scorecard (if available), and a recent passport photo. We will guide you on additional documents as your application progresses.' },
+    ],
+  },
+  {
+    id: 'visa',
+    label: 'Visa Application',
+    items: [
+      { question: 'What is your visa success rate?', answer: 'Our overall visa success rate exceeds 85%. Specific rates by country: UK 92%, Australia 88%, USA 87%, Canada 85%, Cyprus 85%, Malaysia 95%. These are AGS client success rates, not official government approval rates.' },
+      { question: 'Do you prepare visa documents or just guide me?', answer: 'We provide comprehensive visa support: document checklist, cover letter drafting, financial document review, SOP writing assistance, and mock visa interviews (for USA). We review every document before submission.' },
+      { question: 'What is an SOP and why is it important?', answer: 'A Statement of Purpose (SOP) or Personal Statement explains your academic background, career goals, and reasons for choosing a specific university and country. A strong SOP significantly increases your visa and admission success. AGS helps you craft a compelling, honest SOP.' },
+      { question: 'How much money do I need to show in my bank account?', answer: 'Requirements vary by country: UK — 9 months\' tuition + £1,334/month; Canada — CAD 10,000 GIC + first year tuition; Australia — AUD 21,041/year; Malaysia — relatively modest (BDT 3–5 lakh). We advise on exact amounts based on your specific case.' },
+      { question: 'Can my parents\' bank account be used for financial proof?', answer: 'Yes, in most cases. Parental sponsorship is widely accepted. You\'ll need bank statements (typically 6 months), ITR (income tax returns), and a sponsorship letter. We guide you on preparing these documents properly.' },
+      { question: 'What happens if my visa is rejected?', answer: 'First, don\'t panic. We analyse the refusal reason, address the weaknesses, and help you reapply with a stronger application. Many of our students got visas on their second attempt after an AGS-assisted reapplication.' },
+      { question: 'Does AGS submit the visa application on my behalf?', answer: 'For most countries, the student or their representative submits the application. AGS prepares all documents, provides detailed submission instructions, and accompanies you to the visa application centre where needed.' },
+      { question: 'Do I need to show funds for the entire course or just one year?', answer: 'It varies by country. UK requires funds for the first year only (per CAS). Canada requires GIC plus one year\'s fees. Australia requires annual living allowance proof. We provide country-specific guidance on this.' },
+    ],
+  },
+  {
+    id: 'universities',
+    label: 'Universities',
+    items: [
+      { question: 'How do you select which university to recommend?', answer: 'We conduct a profile assessment considering your academic grades, IELTS score, budget, preferred country, field of study, and career goals. We then shortlist 3–5 universities that match your profile, always prioritising your best interest over our partnership arrangements.' },
+      { question: 'Are all your partner universities genuinely good?', answer: 'Yes. We only partner with accredited, government-recognised institutions. All our partners are listed by their respective national education authorities. We regularly visit partner campuses and monitor graduate employment outcomes.' },
+      { question: 'Can I apply to universities not on your partner list?', answer: 'Absolutely. We assist with applications to any university in our 12 destination countries, including elite universities like Oxford, Cambridge, Harvard, and MIT. Our consultation is about your best fit, not just our partners.' },
+      { question: 'What is a twinning or 3+0 program?', answer: 'A twinning or 3+0 program lets you complete a foreign (typically UK or Australian) university degree entirely in Malaysia or another low-cost country, at a fraction of the overseas cost. The degree awarded is from the overseas partner university.' },
+      { question: 'How do I know if a Malaysian or Cypriot degree will be accepted in Bangladesh?', answer: 'Any degree from a university listed by the host country\'s Ministry of Education is recognised internationally. EU degrees (Cyprus, Lithuania, Malta, Hungary) carry particular weight. We only recommend programmes with verified recognition.' },
+      { question: 'Can I transfer to another university after arriving abroad?', answer: 'Transfer policies vary by country and institution. It is generally possible, but may affect your visa status. We advise making the right choice upfront rather than planning to transfer, and help with transfers when necessary.' },
+      { question: 'What is a conditional vs. unconditional offer?', answer: 'A conditional offer requires you to meet certain conditions (e.g., achieve a specific IELTS score or final exam result) before enrollment is confirmed. An unconditional offer means you\'ve been accepted with no remaining conditions. We help you convert conditional to unconditional offers.' },
+      { question: 'Are there programs in English at all your partner universities?', answer: 'Yes. All programs we recommend to Bangladeshi students are taught in English. Even in countries like Lithuania, Hungary, and China, we only recommend English-medium programs.' },
+    ],
+  },
+  {
+    id: 'costs',
+    label: 'Fees & Scholarships',
+    items: [
+      { question: 'What is the cheapest destination to study abroad?', answer: 'Malaysia is the most affordable among our destinations, with tuition from BDT 3.5 lakh/year and living costs as low as BDT 40,000/month. Lithuania and Hungary also offer very affordable European education. China offers extremely low costs with government scholarship opportunities.' },
+      { question: 'Do partner universities offer scholarships to AGS students?', answer: 'Yes. Many of our partner universities offer exclusive scholarships or discounts to students applying through AGS. These range from 10–50% tuition waivers. We always negotiate the best available scholarship for your profile.' },
+      { question: 'What is the total cost of studying in the UK for 1 year?', answer: 'A typical 1-year UK master\'s costs: tuition GBP 12,000–25,000, living expenses GBP 12,000–16,000 (varies by city). London is significantly more expensive. Total cost in BDT: approximately BDT 35–55 lakh per year for master\'s programs.' },
+      { question: 'Is the Stipendium Hungaricum scholarship available for Bangladeshi students?', answer: 'Yes! Bangladesh is a partner country of the Stipendium Hungaricum program, which offers fully-funded scholarships for Hungarian universities. AGS has experience guiding students through this competitive scholarship process.' },
+      { question: 'Can I pay university fees in instalments?', answer: 'Most universities allow semester-based payment. Some offer monthly instalment plans. AGS helps you understand each university\'s payment terms and plan your finances accordingly.' },
+      { question: 'Are there any hidden charges by AGS?', answer: 'No. Our counselling, university shortlisting, application assistance, and SOP review are all free. You pay directly to the university for tuition. There are government/embassy fees for visas that are non-refundable.' },
+      { question: 'What is the Chinese Government Scholarship and how can I apply?', answer: 'The CSC (China Scholarship Council) scholarship offers full funding: tuition, accommodation, monthly stipend, and medical insurance. Bangladesh has a national quota. AGS guides eligible students through the competitive application process.' },
+      { question: 'Can I get a student loan in Bangladesh to fund my studies abroad?', answer: 'Several Bangladeshi banks offer education loans for studying abroad, including BRAC Bank, Dutch-Bangla Bank, and Prime Bank. AGS can connect you with loan officers and help you prepare the required documentation.' },
+    ],
+  },
+  {
+    id: 'pre-departure',
+    label: 'Pre-Departure',
+    items: [
+      { question: 'What does AGS\'s pre-departure support include?', answer: 'Our pre-departure sessions cover: packing advice, airport procedures, currency exchange, SIM card options, accommodation setup, opening a bank account abroad, cultural adjustment tips, and contacts for Bangladeshi student communities at your destination.' },
+      { question: 'How do I open a bank account in a foreign country?', answer: 'Bank account procedures vary by country. In the UK, many students use Monzo or Wise before arrival, then switch to a traditional bank. In Malaysia, CIMB and Maybank are popular with international students. We provide country-specific guides.' },
+      { question: 'Should I bring money in cash or card?', answer: 'We recommend a combination: keep USD 500–1,000 in cash for immediate needs, carry a Wise or Mastercard debit card for international spending, and transfer funds via remittance services (bKash, Western Union, or Swift transfer) as needed.' },
+      { question: 'What type of accommodation should I choose?', answer: 'Options include university halls (safest, most social), private student accommodation, shared flats, or homestays. We provide country-specific accommodation guides and connect students with housing resources and Bangladeshi communities.' },
+      { question: 'What should I pack for studying abroad?', answer: 'Essential items: warm clothing (UK, Canada, Lithuania), lightweight clothes (Malaysia, Cyprus), all original academic documents (keep copies separately), local medications, your National ID, and a modest amount of local currency. We provide a detailed packing list based on your destination.' },
+      { question: 'Can my family visit me while I study abroad?', answer: 'Yes. Family members can apply for tourist/visitor visas to visit you. Some countries (like the UK) require you to show sufficient funds to support their visit. We advise on visa requirements for family visits.' },
+      { question: 'What is the best time to buy flight tickets?', answer: 'Book tickets at least 6–8 weeks before your departure date. Prices are generally lower if you book on weekdays. We share our agent contacts for competitive fares and also advise on free student baggage allowances.' },
+      { question: 'Do I need travel insurance?', answer: 'Travel and health insurance is mandatory for most countries (Australia requires OSHC, UK requires NHS surcharge, others require private insurance). We help you find the right policy at a good price before departure.' },
+    ],
+  },
+  {
+    id: 'ags-services',
+    label: 'AGS Services',
+    items: [
+      { question: 'What services does AGS provide?', answer: 'AGS provides: free counselling, university shortlisting, application processing, SOP/personal statement assistance, document preparation, visa guidance, scholarship negotiation, pre-departure orientation, and post-arrival support connections.' },
+      { question: 'How long has AGS been operating?', answer: 'AGS was established in 2022. In a short time, we have built a track record of 500+ successful student placements, 40+ university partnerships, and four offices across Bangladesh (Banani, Mirpur, Dhanmondi, Sylhet).' },
+      { question: 'Is AGS licensed and regulated?', answer: 'Yes. AGS operates as a registered business entity in Bangladesh. We maintain formal partnership agreements with all our affiliated universities. We are transparent about our relationships and do not receive undisclosed commissions.' },
+      { question: 'Can AGS help with IELTS preparation?', answer: 'While we don\'t run IELTS classes, we can recommend trusted IELTS preparation centres and connect you with resources. We also advise on the minimum score needed for your target university and whether IELTS can be waived.' },
+      { question: 'What if I change my mind about the country or university after starting?', answer: 'We understand preferences evolve. If you haven\'t paid university fees yet, we can easily redirect your application. After payment, changes may involve forfeiting deposits. Always discuss changes with your AGS counsellor before taking action.' },
+      { question: 'Does AGS offer help for students who are already abroad?', answer: 'For AGS-placed students, we offer limited post-arrival support including connecting you to alumni networks and advising on common issues. For new queries (transfers, appeals), reach out to us and we\'ll do our best to assist.' },
+      { question: 'Can AGS help my sibling/friend even if I applied independently?', answer: 'Absolutely! Referrals are always welcome. Your sibling or friend will receive the same professional, free counselling regardless of how they were referred. Many of our students have referred family members.' },
+      { question: 'How do I get started with AGS?', answer: 'Simply WhatsApp us at +880 1701294451, email akashbariglobalservices@gmail.com, or fill out our contact form. We\'ll schedule a free 30-minute counselling session at a time convenient for you, either in-person or online.' },
+    ],
+  },
+];
