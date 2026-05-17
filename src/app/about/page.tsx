@@ -1,39 +1,44 @@
 import type { Metadata } from 'next';
-import { CheckCircle2, Award, Users, Globe, Building2 } from 'lucide-react';
-import { TeamCard } from '@/components/about/TeamCard';
-import { SectionHeader } from '@/components/ui/SectionHeader';
-import { SITE_TAGLINE, OFFICE_LOCATIONS, STAT_NUMBERS } from '@/lib/constants';
+import { Globe, Award, Users, MapPin, Phone, Clock, Heart, Shield, Lightbulb } from 'lucide-react';
+import { STAT_NUMBERS, OFFICE_LOCATIONS } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: `Learn about Akashbari Global Services — Bangladesh's trusted study-abroad consultancy established in 2022 with offices in Dhaka and Sylhet.`,
+  description:
+    'Learn about Akashbari Global Services — Bangladesh\'s trusted study-abroad consultancy established in 2022 with offices across Dhaka and Sylhet.',
 };
 
 const TEAM = [
-  { name: 'Md. Raihan Islam', title: 'Founder & CEO', initials: 'RI', specializations: ['UK', 'Canada', 'Australia'], color: '#0A5C36' },
-  { name: 'Sumaiya Akter', title: 'Senior Counsellor', initials: 'SA', specializations: ['Malaysia', 'Cyprus', 'EU'], color: '#1A8A56' },
-  { name: 'Farid Uddin', title: 'Visa Specialist', initials: 'FU', specializations: ['UK Visa', 'Canada Visa', 'USA Visa'], color: '#F5A623' },
-  { name: 'Taslima Begum', title: 'Admissions Officer', initials: 'TB', specializations: ['University Applications', 'SOP Writing'], color: '#0A5C36' },
-  { name: 'Nahid Hossain', title: 'Branch Manager — Sylhet', initials: 'NH', specializations: ['Sylhet', 'Pre-Departure', 'Lithuania'], color: '#1A8A56' },
-  { name: 'Runa Parvin', title: 'Student Support Executive', initials: 'RP', specializations: ['Post-Arrival', 'Community'], color: '#F5A623' },
+  { name: 'Md. Raihan Islam', title: 'Founder & CEO', initials: 'RI', specializations: ['UK', 'Canada', 'Australia'] },
+  { name: 'Sumaiya Akter', title: 'Senior Counsellor', initials: 'SA', specializations: ['Malaysia', 'Cyprus', 'EU'] },
+  { name: 'Farid Uddin', title: 'Visa Specialist', initials: 'FU', specializations: ['UK Visa', 'Canada Visa'] },
+  { name: 'Taslima Begum', title: 'Admissions Officer', initials: 'TB', specializations: ['Applications', 'SOP'] },
+  { name: 'Nahid Hossain', title: 'Branch Manager — Sylhet', initials: 'NH', specializations: ['Lithuania', 'Pre-Departure'] },
+  { name: 'Runa Parvin', title: 'Student Support', initials: 'RP', specializations: ['Post-Arrival', 'Alumni'] },
 ];
 
 const MILESTONES = [
-  { year: '2022', event: 'AGS founded in Banani, Dhaka. First 10 students sent to Malaysia.' },
+  { year: '2022', event: 'AGS founded in Banani, Dhaka. First 10 students placed in Malaysia.' },
   { year: '2022', event: 'UK and Cyprus partnerships established. 50+ students placed.' },
-  { year: '2023', event: 'Opened Mirpur and Dhanmondi branches. 200+ cumulative placements.' },
-  { year: '2023', event: 'Lithuania and Hungary destinations added. EU study corridor opened.' },
+  { year: '2023', event: 'Mirpur and Dhanmondi branches opened. 200+ cumulative placements.' },
+  { year: '2023', event: 'Lithuania and Hungary added — EU study corridor established.' },
   { year: '2024', event: 'Sylhet branch opened. 500+ total student placements milestone reached.' },
   { year: '2024', event: '40+ official university partnerships across 12 countries.' },
 ];
 
+const VALUES = [
+  { icon: Heart, title: 'Student-First', desc: 'Every decision we make is guided by what\'s genuinely best for the student — not what earns us the highest commission.' },
+  { icon: Shield, title: 'Transparency', desc: 'No hidden fees, no false promises. We tell you exactly what to expect at every stage of your journey.' },
+  { icon: Lightbulb, title: 'Expertise', desc: 'Country-specific specialists — not generalists. Deep knowledge built through thousands of successful cases.' },
+];
+
 const SISTER_CONCERNS = [
-  { name: 'Akashbari Holidays', desc: 'Tourism and travel services for Bangladeshi travelers', href: '#' },
-  { name: 'Rupkotha Tour', desc: 'Group and corporate travel packages across Asia and Europe', href: '#' },
-  { name: 'Rupkotha Eduworld', desc: 'Vocational training and skill development programs', href: '#' },
-  { name: 'Pan Pacific Travel', desc: 'International air ticket and hotel booking services', href: '#' },
-  { name: 'Cholo Jai Tours', desc: 'Budget tourism and hajj/umrah travel coordination', href: '#' },
-  { name: 'AGS Education', desc: 'Language training and test preparation (IELTS, PTE)', href: '#' },
+  { name: 'Akashbari Holidays', desc: 'Tourism and travel services', icon: '✈️' },
+  { name: 'Rupkotha Tour', desc: 'Group and corporate travel', icon: '🗺️' },
+  { name: 'Rupkotha Eduworld', desc: 'Vocational training programs', icon: '📚' },
+  { name: 'Pan Pacific', desc: 'Business consultancy services', icon: '🌏' },
+  { name: 'Cholo Jai Tours', desc: 'Budget travel agency', icon: '🧳' },
+  { name: 'AGS Education', desc: 'Language training & IELTS prep', icon: '🎓' },
 ];
 
 export default function AboutPage() {
@@ -42,23 +47,60 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="bg-primary pt-32 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="max-w-3xl">
+            <span className="inline-block text-white/50 text-xs font-semibold uppercase tracking-[0.2em] mb-5">
+              Established 2022 · Banani, Dhaka
+            </span>
+            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-5 leading-tight">
+              About Akashbari<br />Global Services
+            </h1>
+            <p className="text-white/65 text-lg leading-relaxed max-w-xl">
+              We are Bangladesh&apos;s fastest-growing study-abroad consultancy — with a proven track record of 500+ student placements across 12 countries since 2022.
+            </p>
+          </div>
+
+          {/* Stat chips */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-12">
+            {STAT_NUMBERS.map(stat => (
+              <div key={stat.label} className="bg-white/8 border border-white/10 rounded-xl py-5 px-4 text-center">
+                <p className="font-heading font-bold text-3xl text-accent mb-1">{stat.value}{stat.suffix}</p>
+                <p className="text-white/55 text-xs">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Our Story */}
+      <section className="py-20 md:py-28 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-16 items-start">
             <div>
-              <span className="inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5 text-sm text-white/90 font-medium mb-6">
-                Established 2022 · Banani, Dhaka
-              </span>
-              <h1 className="font-heading text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
-                About Akashbari Global Services
-              </h1>
-              <p className="text-white/75 text-lg leading-relaxed mb-8">
-                {SITE_TAGLINE}. We are Bangladesh&apos;s fastest-growing study-abroad consultancy, with a proven track record of 500+ success stories across 12 countries.
+              <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-4">Our Story</p>
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900 leading-tight mb-5">
+                Built to Make Quality<br />Education Accessible
+              </h2>
+              <p className="text-stone-600 leading-relaxed mb-4">
+                AGS was founded with a straightforward belief: every ambitious Bangladeshi student deserves honest, expert guidance for studying abroad — regardless of their financial background or social connections.
+              </p>
+              <p className="text-stone-600 leading-relaxed mb-4">
+                What started as a small office in Banani with a handful of university partnerships has grown into Bangladesh&apos;s leading study-abroad consultancy, with 4 offices, 40+ university partnerships, and 500+ student success stories across 12 countries.
+              </p>
+              <p className="text-stone-600 leading-relaxed">
+                Our counsellors are not just advisors — many are former international students themselves who understand exactly what it takes to succeed abroad. This lived experience is at the heart of the genuine guidance we offer.
               </p>
             </div>
-            <div className="grid grid-cols-2 gap-4">
-              {STAT_NUMBERS.map(stat => (
-                <div key={stat.label} className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 text-center">
-                  <p className="font-heading text-4xl font-bold text-accent mb-1">{stat.value}{stat.suffix}</p>
-                  <p className="text-white/70 text-sm">{stat.label}</p>
+
+            <div className="space-y-4">
+              {VALUES.map(({ icon: Icon, title, desc }) => (
+                <div key={title} className="flex items-start gap-4 p-5 bg-bg border border-stone-200 rounded-xl">
+                  <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Icon className="w-4.5 h-4.5 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="font-heading font-bold text-stone-900 text-sm mb-1">{title}</h3>
+                    <p className="text-stone-500 text-xs leading-relaxed">{desc}</p>
+                  </div>
                 </div>
               ))}
             </div>
@@ -66,43 +108,27 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Mission/Vision/Values */}
-      <section className="section-padding bg-white">
-        <div className="max-w-7xl mx-auto container-padding">
-          <SectionHeader
-            eyebrow="Who We Are"
-            heading="Our Mission & Values"
-            align="center"
-          />
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+      {/* Mission / Vision */}
+      <section className="py-20 md:py-28 bg-bg">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-3">Who We Are</p>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900">Mission &amp; Vision</h2>
+          </div>
+          <div className="grid md:grid-cols-3 gap-5">
             {[
-              {
-                icon: Globe,
-                title: 'Our Mission',
-                color: 'bg-primary/10 text-primary',
-                text: 'To democratise international education for Bangladeshi students by providing expert, honest, and genuinely free guidance — regardless of students\' background or financial situation.',
-              },
-              {
-                icon: Award,
-                title: 'Our Vision',
-                color: 'bg-accent/10 text-accent',
-                text: 'To be the most trusted and impactful study-abroad consultancy in Bangladesh, enabling 10,000+ students to study globally by 2030.',
-              },
-              {
-                icon: Users,
-                title: 'Our Values',
-                color: 'bg-blue-50 text-blue-600',
-                text: 'Honesty, transparency, and student-first advice. We only recommend programs that genuinely suit each student — never based on commission alone.',
-              },
+              { icon: Globe, label: 'Our Mission', text: 'To democratise international education for Bangladeshi students by providing expert, honest, and genuinely free guidance — regardless of background or financial situation.' },
+              { icon: Award, label: 'Our Vision', text: 'To be the most trusted study-abroad consultancy in Bangladesh, enabling 10,000+ students to study globally by 2030.' },
+              { icon: Users, label: 'Our Values', text: 'Honesty, transparency, and student-first advice. We recommend programs that genuinely suit each student — never based on commission alone.' },
             ].map(item => {
               const Icon = item.icon;
               return (
-                <div key={item.title} className="bg-bg rounded-2xl p-8 border border-border">
-                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 ${item.color}`}>
-                    <Icon className="w-6 h-6" />
+                <div key={item.label} className="bg-white border border-stone-200 rounded-xl p-7">
+                  <div className="w-11 h-11 bg-primary/10 rounded-xl flex items-center justify-center mb-5">
+                    <Icon className="w-5 h-5 text-primary" />
                   </div>
-                  <h3 className="font-heading font-bold text-lg text-gray-900 mb-3">{item.title}</h3>
-                  <p className="text-muted text-sm leading-relaxed">{item.text}</p>
+                  <h3 className="font-heading font-bold text-stone-900 text-base mb-3">{item.label}</h3>
+                  <p className="text-stone-500 text-sm leading-relaxed">{item.text}</p>
                 </div>
               );
             })}
@@ -110,106 +136,129 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Milestones */}
-      <section className="section-padding bg-bg">
-        <div className="max-w-4xl mx-auto container-padding">
-          <SectionHeader
-            eyebrow="Our Journey"
-            heading="AGS Timeline"
-            subheading="From a small office in Banani to Bangladesh's leading study-abroad consultancy."
-            align="center"
-          />
-          <ol className="mt-10 relative border-l-2 border-primary/20 ml-4 space-y-8">
+      {/* Timeline */}
+      <section className="py-20 md:py-28 bg-white">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-3">Our Journey</p>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900">AGS Timeline</h2>
+            <p className="mt-3 text-stone-500 text-sm">From a Banani office to Bangladesh&apos;s leading study-abroad consultancy.</p>
+          </div>
+
+          <div className="relative border-l-2 border-stone-200 ml-4 space-y-8">
             {MILESTONES.map((m, i) => (
-              <li key={i} className="pl-8 relative">
-                <div className="absolute -left-[17px] top-0 bg-primary text-white text-xs font-bold px-2 py-1 rounded-md">
-                  {m.year}
+              <div key={i} className="pl-8 relative">
+                <div className="absolute -left-[17px] top-0">
+                  <span className="bg-primary text-white text-xs font-bold px-2.5 py-1 rounded-md">{m.year}</span>
                 </div>
-                <p className="text-gray-700 pt-0.5">{m.event}</p>
-              </li>
+                <p className="text-stone-700 text-sm leading-relaxed pt-0.5">{m.event}</p>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
       {/* Team */}
-      <section className="section-padding bg-white">
-        <div className="max-w-7xl mx-auto container-padding">
-          <SectionHeader
-            eyebrow="The People Behind AGS"
-            heading="Meet Our Team"
-            subheading="Expert counsellors who have helped hundreds of students achieve their study-abroad dreams."
-            align="center"
-          />
-          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section className="py-20 md:py-28 bg-bg">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-3">Our People</p>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900">The Team Behind AGS</h2>
+            <p className="mt-3 text-stone-500 text-sm max-w-lg mx-auto">Experienced counsellors, visa specialists, and student support professionals dedicated to your success.</p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             {TEAM.map(member => (
-              <TeamCard key={member.name} {...member} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Why choose AGS */}
-      <section className="section-padding bg-bg">
-        <div className="max-w-7xl mx-auto container-padding">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <SectionHeader
-                eyebrow="Why Choose Us"
-                heading="What Sets AGS Apart"
-                align="left"
-              />
-              <ul className="mt-6 space-y-4">
-                {[
-                  '100% free counselling — paid by university partners, not students',
-                  '40+ official university partnerships across 12 countries',
-                  'In-house visa team with 85–95% country-specific success rates',
-                  'Offices in Banani, Mirpur, Dhanmondi, and Sylhet',
-                  'Dedicated pre-departure orientation for every student',
-                  'Post-arrival support and alumni community access',
-                  'No pressure approach — we recommend what\'s right for you',
-                ].map(point => (
-                  <li key={point} className="flex items-start gap-3">
-                    <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span className="text-gray-700">{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="grid grid-cols-2 gap-4">
-              {OFFICE_LOCATIONS.map(office => (
-                <div key={office.id} className="bg-white rounded-xl p-5 border border-border">
-                  <div className="w-9 h-9 bg-primary/10 rounded-lg flex items-center justify-center mb-3">
-                    <Building2 className="w-4 h-4 text-primary" />
-                  </div>
-                  <p className="font-semibold text-gray-900 text-sm mb-1">
-                    {office.name}
-                    {office.isHeadOffice && <span className="text-accent text-xs ml-1">(HQ)</span>}
-                  </p>
-                  <p className="text-xs text-muted">{office.address}</p>
+              <div key={member.name} className="bg-white border border-stone-200 rounded-xl p-5 text-center">
+                <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center text-white text-lg font-bold mx-auto mb-3">
+                  {member.initials}
                 </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Sister concerns */}
-      <section className="section-padding bg-white">
-        <div className="max-w-7xl mx-auto container-padding">
-          <SectionHeader
-            eyebrow="The Akashbari Group"
-            heading="Our Sister Concerns"
-            subheading="AGS is part of the Akashbari Group — a family of businesses serving Bangladeshis across travel, education, and tourism."
-            align="center"
-          />
-          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SISTER_CONCERNS.map(c => (
-              <div key={c.name} className="bg-bg rounded-xl p-5 border border-border hover:border-primary/30 transition-all">
-                <h4 className="font-heading font-bold text-gray-900 mb-1">{c.name}</h4>
-                <p className="text-sm text-muted">{c.desc}</p>
+                <p className="font-heading font-bold text-stone-900 text-xs mb-0.5">{member.name}</p>
+                <p className="text-stone-400 text-xs mb-3">{member.title}</p>
+                <div className="flex flex-wrap gap-1 justify-center">
+                  {member.specializations.map(s => (
+                    <span key={s} className="text-[10px] bg-primary/8 text-primary px-1.5 py-0.5 rounded font-medium">{s}</span>
+                  ))}
+                </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Offices */}
+      <section className="py-20 md:py-28 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-3">4 Locations</p>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900">Visit Us</h2>
+            <p className="mt-3 text-stone-500 text-sm">Free walk-in counselling available Sunday to Thursday at all offices.</p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+            {OFFICE_LOCATIONS.map(office => (
+              <div key={office.id} className={`rounded-xl border p-5 ${office.isHeadOffice ? 'border-primary/30 bg-primary/5' : 'border-stone-200 bg-white'}`}>
+                {office.isHeadOffice && (
+                  <span className="inline-block bg-primary text-white text-xs font-semibold px-2.5 py-0.5 rounded-full mb-3">Head Office</span>
+                )}
+                <h3 className="font-heading font-bold text-stone-900 text-sm mb-4">{office.name}</h3>
+                <div className="space-y-2.5">
+                  <div className="flex items-start gap-2">
+                    <MapPin className="w-3.5 h-3.5 text-primary flex-shrink-0 mt-0.5" />
+                    <span className="text-stone-500 text-xs leading-relaxed">{office.address}</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Phone className="w-3.5 h-3.5 text-primary flex-shrink-0" />
+                    <a href={`tel:${office.phone.replace(/\s/g, '')}`} className="text-stone-500 text-xs hover:text-primary">{office.phone}</a>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <Clock className="w-3.5 h-3.5 text-primary flex-shrink-0 mt-0.5" />
+                    <span className="text-stone-400 text-xs">{office.hours}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Sister Concerns */}
+      <section className="py-20 md:py-28 bg-bg">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-3">Our Network</p>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900">Sister Concerns</h2>
+            <p className="mt-3 text-stone-500 text-sm max-w-md mx-auto">AGS is part of the Akashbari group — a family of companies serving Bangladeshi travellers and students.</p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+            {SISTER_CONCERNS.map(c => (
+              <div key={c.name} className="bg-white border border-stone-200 rounded-xl p-5 text-center">
+                <div className="text-3xl mb-3">{c.icon}</div>
+                <p className="font-heading font-bold text-stone-900 text-xs mb-1">{c.name}</p>
+                <p className="text-stone-400 text-xs">{c.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-20 bg-primary text-center">
+        <div className="max-w-2xl mx-auto px-4">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-white mb-4">
+            Ready to Start Your Journey?
+          </h2>
+          <p className="text-white/60 mb-8 text-sm">
+            Book a free consultation with one of our expert counsellors today.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="/apply" className="inline-flex items-center justify-center gap-2 bg-accent text-white font-semibold text-sm px-8 py-3.5 rounded-lg hover:bg-accent-dark">
+              Book Free Consultation
+            </a>
+            <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-white/10 text-white font-semibold text-sm px-8 py-3.5 rounded-lg hover:bg-white/20 border border-white/15">
+              Contact Us
+            </a>
           </div>
         </div>
       </section>

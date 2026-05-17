@@ -21,14 +21,14 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
           <Link
             href="/"
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover transition-colors"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover"
           >
             <Home className="w-4 h-4" />
             Go Home
           </Link>
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-border text-gray-700 font-semibold rounded-xl hover:border-primary hover:text-primary transition-colors"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-border text-gray-700 font-semibold rounded-xl hover:border-primary hover:text-primary"
           >
             Contact Us
             <ArrowRight className="w-4 h-4" />
@@ -42,7 +42,7 @@ export default function NotFound() {
             { label: 'Find My Fit', href: '/finder' },
             { label: 'Apply Now', href: '/apply' },
           ].map(link => (
-            <Link key={link.href} href={link.href} className="py-2 bg-white border border-border rounded-lg text-gray-700 hover:border-primary/40 hover:text-primary transition-colors">
+            <Link key={link.href} href={link.href} className="py-2 bg-white border border-border rounded-lg text-gray-700 hover:border-primary/40 hover:text-primary">
               {link.label}
             </Link>
           ))}

@@ -50,7 +50,7 @@ export function FinderTeaser() {
                   {[...Array(8)].map((_, i) => (
                     <div
                       key={i}
-                      className={`h-1.5 rounded-full transition-all ${i === 0 ? 'w-8 bg-primary' : 'w-4 bg-gray-200'}`}
+                      className={`h-1.5 rounded-full ${i === 0 ? 'w-8 bg-primary' : 'w-4 bg-gray-200'}`}
                     />
                   ))}
                 </div>
@@ -64,7 +64,7 @@ export function FinderTeaser() {
                 {['Bachelor\'s', 'Master\'s', 'PhD', 'Foundation'].map((level, i) => (
                   <button
                     key={level}
-                    className={`p-4 rounded-xl border-2 text-sm font-semibold transition-all hover:scale-[1.02] active:scale-[0.98] ${
+                    className={`p-4 rounded-xl border-2 text-sm font-semibold hover:scale-[1.02] active:scale-[0.98] ${
                       i === 1
                         ? 'border-primary bg-primary/5 text-primary'
                         : 'border-border text-gray-700 hover:border-primary/40'

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { GraduationCap, MapPin, Phone, Mail, MessageCircle } from 'lucide-react';
-import { SITE_NAME, SITE_TAGLINE, OFFICE_LOCATIONS, SOCIAL_LINKS, WHATSAPP_URL, EMAIL, PHONE_NUMBER } from '@/lib/constants';
+import { SITE_NAME, OFFICE_LOCATIONS, SOCIAL_LINKS, WHATSAPP_URL, EMAIL, PHONE_NUMBER } from '@/lib/constants';
 
 const footerCountries = [
   { name: 'United Kingdom', slug: 'uk' },
@@ -32,7 +32,7 @@ const serviceLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-white">
+    <footer className="bg-stone-900 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         {/* Main Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
@@ -48,16 +48,16 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-white/70 text-sm leading-relaxed mb-6 max-w-xs">
-              {SITE_TAGLINE}. Bangladesh&apos;s trusted study-abroad consultancy since 2022.
+              Bangladesh&apos;s trusted study-abroad consultancy since 2022. Helping 500+ students achieve their global education dreams.
             </p>
 
             {/* Contact */}
             <div className="space-y-2 mb-6">
-              <a href={`tel:${PHONE_NUMBER.replace(/\s/g, '')}`} className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors">
+              <a href={`tel:${PHONE_NUMBER.replace(/\s/g, '')}`} className="flex items-center gap-2 text-sm text-white/70 hover:text-white">
                 <Phone className="w-4 h-4 flex-shrink-0" />
                 {PHONE_NUMBER}
               </a>
-              <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors">
+              <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 text-sm text-white/70 hover:text-white">
                 <Mail className="w-4 h-4 flex-shrink-0" />
                 {EMAIL}
               </a>
@@ -69,10 +69,10 @@ export function Footer() {
 
             {/* Socials */}
             <div className="flex items-center gap-3">
-              <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors text-white text-xs font-bold">f</a>
-              <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors text-white text-xs font-bold">in</a>
-              <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors text-white text-xs font-bold">li</a>
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+              <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 text-white text-xs font-bold">f</a>
+              <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 text-white text-xs font-bold">in</a>
+              <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20 text-white text-xs font-bold">li</a>
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-white/20">
                 <MessageCircle className="w-4 h-4" />
               </a>
             </div>
@@ -84,7 +84,7 @@ export function Footer() {
             <ul className="space-y-2.5">
               {serviceLinks.map(link => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-white/70 hover:text-white transition-colors">
+                  <Link href={link.href} className="text-sm text-white/70 hover:text-white">
                     {link.label}
                   </Link>
                 </li>
@@ -98,7 +98,7 @@ export function Footer() {
             <ul className="space-y-2.5">
               {footerCountries.map(c => (
                 <li key={c.slug}>
-                  <Link href={`/countries/${c.slug}`} className="text-sm text-white/70 hover:text-white transition-colors">
+                  <Link href={`/countries/${c.slug}`} className="text-sm text-white/70 hover:text-white">
                     {c.name}
                   </Link>
                 </li>
@@ -112,7 +112,7 @@ export function Footer() {
             <ul className="space-y-2.5">
               {quickLinks.map(link => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-white/70 hover:text-white transition-colors">
+                  <Link href={link.href} className="text-sm text-white/70 hover:text-white">
                     {link.label}
                   </Link>
                 </li>
@@ -135,13 +135,18 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-white/50 text-sm">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-3 text-white/35 text-xs">
           <p>© {new Date().getFullYear()} {SITE_NAME}. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
-            <span>Made with ❤ in Bangladesh</span>
+            <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-white">Terms of Service</Link>
           </div>
+          <p>
+            Created by{' '}
+            <a href="https://thinkcrypt.io" target="_blank" rel="noopener noreferrer" className="text-white/60 hover:text-white font-medium">
+              Thinkcrypt
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -1,89 +1,79 @@
-'use client';
-
+import Link from 'next/link';
 import { MessageSquare, ClipboardList, FileCheck, GraduationCap, Plane } from 'lucide-react';
-import { SectionHeader } from '@/components/ui/SectionHeader';
-import { Button } from '@/components/ui/Button';
 
 const STEPS = [
   {
-    number: '01',
     icon: MessageSquare,
     title: 'Free Counselling',
-    description: 'Meet our expert counsellors to assess your profile, discuss goals, and explore the best destinations for you.',
-    color: 'bg-blue-50 text-blue-600',
+    description: 'Meet our expert counsellors who assess your profile, discuss your goals, and map out the best study destinations.',
   },
   {
-    number: '02',
     icon: ClipboardList,
     title: 'Profile Assessment',
-    description: 'We evaluate your academic results, IELTS score, budget, and career goals to shortlist the perfect universities.',
-    color: 'bg-green-50 text-green-600',
+    description: 'We evaluate your academics, IELTS score, budget, and career goals to shortlist the perfect universities for you.',
   },
   {
-    number: '03',
     icon: FileCheck,
-    title: 'Application & Visa',
-    description: 'We handle your university application and prepare a bullet-proof visa application with all required documents.',
-    color: 'bg-accent/10 text-accent',
+    title: 'Application & Docs',
+    description: 'We handle your university application, SOP writing, and document preparation — end to end, at no cost.',
   },
   {
-    number: '04',
     icon: GraduationCap,
     title: 'Offer & Scholarship',
-    description: 'Receive your offer letter and maximum available scholarship with our expert negotiation on your behalf.',
-    color: 'bg-purple-50 text-purple-600',
+    description: 'Secure your offer letter and maximum scholarship through our direct university partnerships.',
   },
   {
-    number: '05',
     icon: Plane,
-    title: 'Departure Support',
-    description: 'Pre-departure orientation, accommodation setup, airport guidance, and connections to alumni communities abroad.',
-    color: 'bg-primary/10 text-primary',
+    title: 'Visa & Departure',
+    description: 'Expert visa preparation, pre-departure orientation, and alumni community connections when you land.',
   },
 ];
 
 export function HowItWorksSection() {
   return (
-    <section className="section-padding bg-bg">
-      <div className="max-w-7xl mx-auto container-padding">
-        <SectionHeader
-          eyebrow="The AGS Process"
-          heading="Your Path to Studying Abroad"
-          subheading="From your first conversation with us to landing at your university — we guide you every step of the way."
-          className="mb-14"
-        />
-
-        <div className="relative">
-          {/* Connector line (desktop) */}
-          <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-blue-200 via-primary/30 to-primary/50" />
-
-          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 relative z-10">
-            {STEPS.map((step, i) => {
-              const Icon = step.icon;
-              return (
-                <div
-                  key={i}
-                  className="flex flex-col items-center text-center"
-                >
-                  {/* Icon circle */}
-                  <div className={`w-20 h-20 rounded-2xl ${step.color} flex items-center justify-center mb-4 shadow-sm relative`}>
-                    <Icon className="w-9 h-9" />
-                    <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center">
-                      {i + 1}
-                    </span>
-                  </div>
-                  <h3 className="font-heading font-bold text-gray-900 mb-2">{step.title}</h3>
-                  <p className="text-muted text-sm leading-relaxed">{step.description}</p>
-                </div>
-              );
-            })}
-          </div>
+    <section className="py-12 md:py-16 bg-bg">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-14">
+          <p className="text-primary font-semibold text-xs uppercase tracking-[0.15em] mb-3">The AGS Process</p>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900 leading-tight">
+            Your Path to Studying Abroad
+          </h2>
+          <p className="mt-3 text-stone-500 max-w-lg mx-auto text-sm">
+            From your first consultation to landing at your dream university — we guide every step.
+          </p>
         </div>
 
-        <div className="text-center mt-12">
-          <Button href="/apply" variant="primary" size="lg">
-            Book Free Consultation
-          </Button>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          {STEPS.map((step, i) => {
+            const Icon = step.icon;
+            return (
+              <div key={i} className="relative">
+                {/* Connector line for desktop */}
+                {i < STEPS.length - 1 && (
+                  <div className="hidden lg:block absolute top-5 left-[calc(50%+22px)] right-[-50%] h-px bg-stone-200 z-0" />
+                )}
+                <div className="relative z-10 flex flex-col items-center text-center sm:items-start sm:text-left lg:items-center lg:text-center">
+                  <div className="w-10 h-10 bg-white border border-stone-200 rounded-xl flex items-center justify-center mb-3 shadow-sm flex-shrink-0">
+                    <Icon className="w-4.5 h-4.5 text-primary" />
+                  </div>
+                  <div className="flex items-center gap-2 mb-2">
+                    <span className="text-xs font-bold text-stone-300 font-heading">0{i + 1}</span>
+                    <h3 className="font-heading font-bold text-stone-900 text-sm">{step.title}</h3>
+                  </div>
+                  <p className="text-stone-500 text-xs leading-relaxed">{step.description}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link
+            href="/apply"
+            className="inline-flex items-center gap-2 bg-primary text-white font-semibold text-sm px-7 py-3 rounded-lg hover:bg-primary-hover"
+          >
+            Start with a Free Consultation
+          </Link>
         </div>
       </div>
     </section>

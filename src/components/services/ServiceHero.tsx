@@ -14,9 +14,9 @@ export function ServiceHero({ service }: ServiceHeroProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
         <nav className="flex items-center gap-1.5 text-white/70 text-sm mb-8">
-          <Link href="/" className="hover:text-white transition-colors">Home</Link>
+          <Link href="/" className="hover:text-white">Home</Link>
           <ChevronRight className="w-3.5 h-3.5" />
-          <Link href="/services" className="hover:text-white transition-colors">Services</Link>
+          <Link href="/services" className="hover:text-white">Services</Link>
           <ChevronRight className="w-3.5 h-3.5" />
           <span className="text-white">{service.shortTitle}</span>
         </nav>

@@ -10,52 +10,31 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: "#0A5C36",
-          hover: "#1A8A56",
-          50: "#E8F5EE",
-          100: "#C5E4D1",
-          200: "#9ED1B0",
-          300: "#77BE8F",
-          400: "#50AB6E",
-          500: "#0A5C36",
-          600: "#094F2E",
-          700: "#074226",
-          800: "#05351E",
-          900: "#032816",
+          DEFAULT: "#1c1917",
+          hover: "#292524",
+          light: "#f5f5f4",
         },
         accent: {
-          DEFAULT: "#F5A623",
-          light: "#F7BA52",
-          dark: "#D4890A",
+          DEFAULT: "#E8A020",
+          dark: "#C68B10",
+          light: "#FEF6E7",
         },
         bg: {
-          DEFAULT: "#FAFAF8",
+          DEFAULT: "#F8F7F4",
         },
         surface: "#FFFFFF",
-        muted: "#6B7280",
-        border: "#E5E7EB",
+        muted: "#8C8680",
+        border: "#E5E0D8",
       },
       fontFamily: {
         heading: ["var(--font-sora)", "sans-serif"],
         body: ["var(--font-dm-sans)", "sans-serif"],
       },
-      animation: {
-        marquee: "marquee 35s linear infinite",
-        "marquee-reverse": "marquee-reverse 35s linear infinite",
-        "pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+      fontSize: {
+        "2xs": ["11px", { lineHeight: "1.5", letterSpacing: "0.05em" }],
       },
-      keyframes: {
-        marquee: {
-          "0%": { transform: "translateX(0)" },
-          "100%": { transform: "translateX(-50%)" },
-        },
-        "marquee-reverse": {
-          "0%": { transform: "translateX(-50%)" },
-          "100%": { transform: "translateX(0)" },
-        },
-      },
-      borderRadius: {
-        "4xl": "2rem",
+      letterSpacing: {
+        widest: "0.2em",
       },
     },
   },

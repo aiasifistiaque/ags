@@ -3,7 +3,7 @@ import './globals.css';
 import { sora, dmSans } from '@/lib/fonts';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
-import { WhatsAppFAB } from '@/components/layout/WhatsAppFAB';
+import { FloatingWidgets } from '@/components/layout/FloatingWidgets';
 import { MobileBottomCTA } from '@/components/layout/MobileBottomCTA';
 import { LocalBusinessSchema } from '@/components/seo/LocalBusinessSchema';
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL } from '@/lib/constants';
@@ -19,13 +19,6 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: 'en_US',
     type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-  },
-  robots: {
-    index: true,
-    follow: true,
   },
 };
 
@@ -43,7 +36,7 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
-        <WhatsAppFAB />
+        <FloatingWidgets />
         <MobileBottomCTA />
       </body>
     </html>

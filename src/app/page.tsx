@@ -1,14 +1,13 @@
 import type { Metadata } from 'next';
-import { HeroSection } from '@/components/sections/home/HeroSection';
+import { HeroCarousel } from '@/components/sections/home/HeroCarousel';
 import { StatsStrip } from '@/components/sections/home/StatsStrip';
 import { HowItWorksSection } from '@/components/sections/home/HowItWorksSection';
+import { TopUniversitiesSection } from '@/components/sections/home/TopUniversitiesSection';
 import { CountriesCarousel } from '@/components/sections/home/CountriesCarousel';
-import { FinderTeaser } from '@/components/sections/home/FinderTeaser';
-import { WhyAGSSection } from '@/components/sections/home/WhyAGSSection';
-import { AffiliationsMarquee } from '@/components/sections/home/AffiliationsMarquee';
-import { TestimonialsSection } from '@/components/sections/home/TestimonialsSection';
-import { SuccessGallery } from '@/components/sections/home/SuccessGallery';
+import { VideoSection } from '@/components/sections/home/VideoSection';
 import { PhotoGallery } from '@/components/sections/home/PhotoGallery';
+import { WhyAGSSection } from '@/components/sections/home/WhyAGSSection';
+import { TestimonialsSection } from '@/components/sections/home/TestimonialsSection';
 import { LocationsSection } from '@/components/sections/home/LocationsSection';
 import { HomeFinalCTA } from '@/components/sections/home/HomeFinalCTA';
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL } from '@/lib/constants';
@@ -27,16 +26,15 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
+      <HeroCarousel />
       <StatsStrip />
       <HowItWorksSection />
+      <TopUniversitiesSection />
       <CountriesCarousel />
-      <FinderTeaser />
-      <WhyAGSSection />
-      <AffiliationsMarquee />
-      <TestimonialsSection />
+      <VideoSection />
       <PhotoGallery />
-      <SuccessGallery />
+      <WhyAGSSection />
+      <TestimonialsSection />
       <LocationsSection />
       <HomeFinalCTA />
     </>

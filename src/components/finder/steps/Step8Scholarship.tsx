@@ -53,7 +53,7 @@ export function Step8Scholarship() {
               key={opt.value}
               onClick={() => dispatch({ type: 'SET_ANSWER', payload: { needsScholarship: opt.value } })}
               className={cn(
-                'w-full flex items-center gap-4 p-5 rounded-2xl border-2 text-left transition-all',
+                'w-full flex items-center gap-4 p-5 rounded-2xl border-2 text-left',
                 isSelected
                   ? 'border-primary bg-primary/5'
                   : 'border-border bg-white hover:border-primary/40'

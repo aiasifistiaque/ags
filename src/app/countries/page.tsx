@@ -42,7 +42,7 @@ export default function CountriesPage() {
               <button
                 key={region}
                 onClick={() => setActiveRegion(region)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
+                className={`px-4 py-2 rounded-full text-sm font-medium ${
                   activeRegion === region
                     ? 'bg-primary text-white shadow-sm'
                     : 'bg-white text-gray-600 border border-border hover:border-primary/40 hover:text-primary'
@@ -90,13 +90,13 @@ export default function CountriesPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="/finder"
-              className="inline-flex items-center justify-center px-8 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90 transition-colors"
+              className="inline-flex items-center justify-center px-8 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90"
             >
               Find My University
             </a>
             <a
               href="/contact"
-              className="inline-flex items-center justify-center px-8 py-3.5 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-primary transition-colors"
+              className="inline-flex items-center justify-center px-8 py-3.5 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-primary"
             >
               Talk to a Counsellor
             </a>

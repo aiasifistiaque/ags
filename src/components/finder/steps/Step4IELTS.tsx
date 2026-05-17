@@ -35,7 +35,7 @@ export function Step4IELTS() {
               key={s.value}
               onClick={() => dispatch({ type: 'SET_ANSWER', payload: { ielts: s.value } })}
               className={cn(
-                'flex flex-col items-center gap-1 p-4 rounded-2xl border-2 text-center transition-all',
+                'flex flex-col items-center gap-1 p-4 rounded-2xl border-2 text-center',
                 isSelected
                   ? 'border-primary bg-primary/5'
                   : 'border-border bg-white hover:border-primary/40'

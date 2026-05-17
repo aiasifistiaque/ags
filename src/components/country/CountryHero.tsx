@@ -28,9 +28,9 @@ export function CountryHero({ country }: CountryHeroProps) {
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-32">
         {/* Breadcrumb */}
         <nav className="flex items-center gap-1.5 text-white/70 text-sm mb-6">
-          <Link href="/" className="hover:text-white transition-colors">Home</Link>
+          <Link href="/" className="hover:text-white">Home</Link>
           <ChevronRight className="w-3.5 h-3.5" />
-          <Link href="/countries" className="hover:text-white transition-colors">Study Destinations</Link>
+          <Link href="/countries" className="hover:text-white">Study Destinations</Link>
           <ChevronRight className="w-3.5 h-3.5" />
           <span className="text-white">{country.name}</span>
         </nav>

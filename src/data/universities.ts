@@ -47,7 +47,7 @@ export const UNIVERSITIES: University[] = [
     founded: 2004,
     description: 'Philips University is a modern private university in Cyprus offering internationally recognised degrees in business, law, and IT, taught entirely in English within the EU.',
     logo: '',
-    heroImage: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80',
     programs: [
       { name: 'BA Business Administration', level: 'Bachelor', duration: '4 years', tuitionPerYear: 5500, minIELTS: 5.5, fields: ['Business', 'Management'] },
       { name: 'BSc Computer Science', level: 'Bachelor', duration: '4 years', tuitionPerYear: 5500, minIELTS: 5.5, fields: ['Computer Science', 'IT'] },

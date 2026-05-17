@@ -44,7 +44,7 @@ export function Step5Region() {
               key={r.value}
               onClick={() => toggle(r.value)}
               className={cn(
-                'flex items-center gap-4 p-4 rounded-2xl border-2 text-left transition-all',
+                'flex items-center gap-4 p-4 rounded-2xl border-2 text-left',
                 isSelected
                   ? 'border-primary bg-primary/5'
                   : 'border-border bg-white hover:border-primary/40'

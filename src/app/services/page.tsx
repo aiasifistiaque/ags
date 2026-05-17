@@ -42,7 +42,7 @@ export default function ServicesPage() {
             {SERVICES.map((service, i) => {
               const Icon = ICON_MAP[service.icon] ?? MessageCircle;
               return (
-                <div key={service.slug} className="bg-white rounded-2xl border border-border overflow-hidden hover:shadow-md transition-all group">
+                <div key={service.slug} className="bg-white rounded-2xl border border-border overflow-hidden group">
                   {/* Color bar */}
                   <div className="h-2 bg-primary" />
                   <div className="p-8">
@@ -73,7 +73,7 @@ export default function ServicesPage() {
 
                     <Link
                       href={`/services/${service.slug}`}
-                      className="inline-flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3 transition-all"
+                      className="inline-flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3"
                     >
                       Learn More <ArrowRight className="w-4 h-4" />
                     </Link>
@@ -125,7 +125,7 @@ export default function ServicesPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/apply"
-              className="px-8 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90 transition-colors"
+              className="px-8 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90"
             >
               Book Free Consultation
             </Link>
@@ -133,7 +133,7 @@ export default function ServicesPage() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-3.5 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-primary transition-colors"
+              className="px-8 py-3.5 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-primary"
             >
               WhatsApp Us
             </a>

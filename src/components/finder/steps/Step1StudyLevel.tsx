@@ -29,7 +29,7 @@ export function Step1StudyLevel() {
             key={level.value}
             onClick={() => dispatch({ type: 'SET_ANSWER', payload: { level: level.value } })}
             className={cn(
-              'flex items-center gap-4 p-5 rounded-2xl border-2 text-left transition-all',
+              'flex items-center gap-4 p-5 rounded-2xl border-2 text-left',
               selected === level.value
                 ? 'border-primary bg-primary/5'
                 : 'border-border bg-white hover:border-primary/40'

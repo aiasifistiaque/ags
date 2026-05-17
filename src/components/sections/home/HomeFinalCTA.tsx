@@ -1,56 +1,44 @@
-'use client';
-
-import { Phone, MessageCircle } from 'lucide-react';
-import { Button } from '@/components/ui/Button';
-import { WHATSAPP_URL, PHONE_NUMBER } from '@/lib/constants';
+import Link from 'next/link';
+import { MessageCircle, ArrowRight } from 'lucide-react';
+import { WHATSAPP_URL } from '@/lib/constants';
 
 export function HomeFinalCTA() {
   return (
-    <section className="py-20 bg-bg">
-      <div className="max-w-7xl mx-auto container-padding">
-        <div className="relative rounded-4xl overflow-hidden bg-primary px-8 py-14 md:py-20 text-center">
-          {/* Background decoration */}
-          <div className="absolute inset-0 overflow-hidden pointer-events-none">
-            <div className="absolute -top-20 -right-20 w-80 h-80 bg-white/5 rounded-full" />
-            <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-white/5 rounded-full" />
-          </div>
+    <section className="py-12 md:py-16 bg-primary">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span className="inline-block text-white/50 text-xs font-semibold uppercase tracking-[0.2em] mb-5">
+          Ready to Begin?
+        </span>
+        <h2 className="font-heading text-4xl md:text-5xl font-bold text-white mb-5 leading-tight">
+          Your Study Abroad<br />Journey Starts Here.
+        </h2>
+        <p className="text-white/60 text-base mb-10 max-w-md mx-auto leading-relaxed">
+          Book a free 30-minute consultation. No commitment, no fees — just expert advice tailored to your profile.
+        </p>
 
-          <div className="relative z-10">
-            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
-              Ready to Begin?
-            </p>
-            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
-              Your Study Abroad Journey
-              <br />Starts With One Call
-            </h2>
-            <p className="text-white/70 text-lg mb-10 max-w-xl mx-auto">
-              Book a free 30-minute consultation with our experts. No commitment, no pressure — just honest advice tailored to your goals.
-            </p>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <Link
+            href="/apply"
+            className="inline-flex items-center gap-2 bg-accent text-white font-semibold text-sm px-8 py-3.5 rounded-lg hover:bg-accent-dark w-full sm:w-auto justify-center"
+          >
+            Book Free Consultation <ArrowRight className="w-4 h-4" />
+          </Link>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white/10 text-white font-semibold text-sm px-8 py-3.5 rounded-lg hover:bg-white/20 border border-white/15 w-full sm:w-auto justify-center"
+          >
+            <MessageCircle className="w-4 h-4" /> WhatsApp Us
+          </a>
+        </div>
 
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button
-                href={`tel:${PHONE_NUMBER.replace(/\s/g, '')}`}
-                variant="accent"
-                size="lg"
-                leftIcon={<Phone className="w-5 h-5" />}
-              >
-                Call Now
-              </Button>
-              <Button
-                href={WHATSAPP_URL}
-                variant="outline"
-                size="lg"
-                target="_blank"
-                rel="noopener noreferrer"
-                leftIcon={<MessageCircle className="w-5 h-5" />}
-              >
-                WhatsApp Us
-              </Button>
-              <Button href="/apply" variant="ghost" size="lg" className="text-white border-white/30 hover:bg-white/10">
-                Book Online →
-              </Button>
-            </div>
-          </div>
+        {/* Trust signals */}
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-6 text-white/40 text-xs">
+          <span>✓ 100% Free Counselling</span>
+          <span>✓ No Hidden Fees</span>
+          <span>✓ 500+ Success Stories</span>
+          <span>✓ 92% UK Visa Success</span>
         </div>
       </div>
     </section>

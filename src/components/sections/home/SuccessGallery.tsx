@@ -50,8 +50,8 @@ export function SuccessGallery() {
               <div
                 className={`bg-gradient-to-br ${item.color} ${item.span ? 'h-48' : 'h-36'} flex items-end p-4`}
               >
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300" />
-                <div className="relative z-10 translate-y-2 group-hover:translate-y-0 transition-transform">
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20" />
+                <div className="relative z-10 translate-y-2 group-hover:translate-y-0">
                   <p className="text-white font-bold text-sm">{item.name}</p>
                   <p className="text-white/80 text-xs">{item.label} · {item.country}</p>
                 </div>

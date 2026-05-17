@@ -59,7 +59,7 @@ export default function FAQPage() {
           <div className="flex flex-wrap gap-2 mb-8 justify-center">
             <button
               onClick={() => setActiveCategory('all')}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
+              className={`px-4 py-2 rounded-full text-sm font-medium ${
                 activeCategory === 'all'
                   ? 'bg-primary text-white'
                   : 'bg-white border border-border text-gray-600 hover:border-primary/40'
@@ -71,7 +71,7 @@ export default function FAQPage() {
               <button
                 key={cat.id}
                 onClick={() => setActiveCategory(cat.id)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
+                className={`px-4 py-2 rounded-full text-sm font-medium ${
                   activeCategory === cat.id
                     ? 'bg-primary text-white'
                     : 'bg-white border border-border text-gray-600 hover:border-primary/40'
@@ -106,10 +106,10 @@ export default function FAQPage() {
               Our counsellors are happy to answer any question — no matter how specific.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href="/contact" className="px-6 py-2.5 bg-white text-primary font-semibold rounded-xl hover:bg-gray-50 transition-colors text-sm">
+              <a href="/contact" className="px-6 py-2.5 bg-white text-primary font-semibold rounded-xl hover:bg-gray-50 text-sm">
                 Send a Message
               </a>
-              <a href="https://wa.me/8801701294451" target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 border-2 border-white text-white font-semibold rounded-xl hover:bg-white/10 transition-colors text-sm">
+              <a href="https://wa.me/8801701294451" target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 border-2 border-white text-white font-semibold rounded-xl hover:bg-white/10 text-sm">
                 WhatsApp Us
               </a>
             </div>

@@ -41,7 +41,7 @@ export function ProgressBar({
       >
         <div
           className={cn(
-            'h-full rounded-full transition-all duration-700',
+            'h-full rounded-full duration-700',
             color === 'primary' ? 'bg-primary' : 'bg-accent'
           )}
           style={{ width: `${percentage}%` }}

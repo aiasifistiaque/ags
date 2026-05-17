@@ -33,7 +33,7 @@ export function FinderStep({ stepNumber, title, subtitle, children, canProceed =
           </div>
           <div className="w-full bg-gray-100 rounded-full h-2">
             <div
-              className="bg-primary rounded-full h-2 transition-all duration-400"
+              className="bg-primary rounded-full h-2 duration-400"
               style={{ width: `${progress}%` }}
             />
           </div>
@@ -64,7 +64,7 @@ export function FinderStep({ stepNumber, title, subtitle, children, canProceed =
             {stepNumber > 1 ? (
               <button
                 onClick={() => dispatch({ type: 'PREV_STEP' })}
-                className="flex items-center gap-2 text-sm font-medium text-muted hover:text-gray-900 transition-colors"
+                className="flex items-center gap-2 text-sm font-medium text-muted hover:text-gray-900"
               >
                 <ArrowLeft className="w-4 h-4" />
                 Back
@@ -76,7 +76,7 @@ export function FinderStep({ stepNumber, title, subtitle, children, canProceed =
             <button
               onClick={handleNext}
               disabled={!canProceed}
-              className="flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover transition-colors disabled:opacity-50 disabled:pointer-events-none"
+              className="flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover disabled:opacity-50 disabled:pointer-events-none"
             >
               {stepNumber === totalSteps ? 'See Results' : 'Continue'}
               <ArrowRight className="w-4 h-4" />

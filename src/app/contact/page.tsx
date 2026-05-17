@@ -46,7 +46,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-xs text-muted">Call / WhatsApp</p>
-                      <p className="font-semibold text-gray-900 group-hover:text-primary transition-colors">{PHONE_NUMBER}</p>
+                      <p className="font-semibold text-gray-900 group-hover:text-primary">{PHONE_NUMBER}</p>
                     </div>
                   </a>
                   <a href={`mailto:${EMAIL}`} className="flex items-center gap-3 group">
@@ -55,7 +55,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-xs text-muted">Email</p>
-                      <p className="font-semibold text-gray-900 group-hover:text-primary transition-colors">{EMAIL}</p>
+                      <p className="font-semibold text-gray-900 group-hover:text-primary">{EMAIL}</p>
                     </div>
                   </a>
                   <div className="flex items-center gap-3">

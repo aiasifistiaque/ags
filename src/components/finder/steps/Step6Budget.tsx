@@ -52,7 +52,7 @@ export function Step6Budget() {
             <button
               key={preset.max}
               onClick={() => dispatch({ type: 'SET_ANSWER', payload: { budgetMax: preset.max } })}
-              className={`px-4 py-2 rounded-full text-sm font-medium border transition-all ${
+              className={`px-4 py-2 rounded-full text-sm font-medium border ${
                 budget === preset.max
                   ? 'bg-primary text-white border-primary'
                   : 'bg-bg text-gray-600 border-border hover:border-primary/40 hover:text-primary'

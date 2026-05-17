@@ -135,11 +135,11 @@ export default function CountryPage({ params }: PageProps) {
                 <a
                   key={uni.slug}
                   href={`/universities/${uni.slug}`}
-                  className="block bg-bg rounded-xl p-5 border border-border hover:border-primary/30 hover:shadow-md transition-all group"
+                  className="block bg-bg rounded-xl p-5 border border-border hover:border-primary/30 group"
                 >
                   <div className="flex items-start justify-between mb-3">
                     <div>
-                      <p className="font-semibold text-gray-900 group-hover:text-primary transition-colors">
+                      <p className="font-semibold text-gray-900 group-hover:text-primary">
                         {uni.name}
                       </p>
                       <p className="text-sm text-muted">{uni.city}</p>

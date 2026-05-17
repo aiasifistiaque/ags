@@ -23,17 +23,17 @@ interface ButtonProps {
 }
 
 const variantStyles: Record<Variant, string> = {
-  primary: 'bg-primary text-white hover:bg-primary-hover shadow-sm hover:shadow-md',
-  secondary: 'bg-white text-primary border-2 border-primary hover:bg-primary hover:text-white',
+  primary: 'bg-primary text-white hover:bg-primary-hover',
+  secondary: 'bg-white text-primary border border-primary hover:bg-primary/5',
   ghost: 'bg-transparent text-primary hover:bg-primary/10',
-  accent: 'bg-accent text-white hover:bg-accent-dark shadow-sm hover:shadow-md',
-  outline: 'bg-transparent text-white border-2 border-white hover:bg-white hover:text-primary',
+  accent: 'bg-accent text-white hover:bg-accent-dark',
+  outline: 'bg-transparent text-white border border-white hover:bg-white/10',
 };
 
 const sizeStyles: Record<Size, string> = {
   sm: 'text-sm px-4 py-2 rounded-lg',
-  md: 'text-sm px-6 py-3 rounded-xl',
-  lg: 'text-base px-8 py-4 rounded-xl',
+  md: 'text-sm px-5 py-2.5 rounded-lg',
+  lg: 'text-base px-7 py-3.5 rounded-lg',
 };
 
 export function Button({
@@ -52,7 +52,7 @@ export function Button({
   rel,
 }: ButtonProps) {
   const base =
-    'inline-flex items-center justify-center gap-2 font-semibold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-60 disabled:pointer-events-none';
+    'inline-flex items-center justify-center gap-2 font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-60 disabled:pointer-events-none';
 
   const classes = cn(base, variantStyles[variant], sizeStyles[size], className);
 

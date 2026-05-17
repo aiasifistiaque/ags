@@ -26,11 +26,11 @@ export function UniversityHero({ university: uni }: UniversityHeroProps) {
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 pt-32">
         {/* Breadcrumb */}
         <nav className="flex items-center gap-1.5 text-white/70 text-sm mb-6">
-          <Link href="/" className="hover:text-white transition-colors">Home</Link>
+          <Link href="/" className="hover:text-white">Home</Link>
           <ChevronRight className="w-3.5 h-3.5" />
-          <Link href="/universities" className="hover:text-white transition-colors">Universities</Link>
+          <Link href="/universities" className="hover:text-white">Universities</Link>
           <ChevronRight className="w-3.5 h-3.5" />
-          <Link href={`/countries/${uni.countrySlug}`} className="hover:text-white transition-colors">{uni.country}</Link>
+          <Link href={`/countries/${uni.countrySlug}`} className="hover:text-white">{uni.country}</Link>
           <ChevronRight className="w-3.5 h-3.5" />
           <span className="text-white truncate">{uni.name}</span>
         </nav>
@@ -119,7 +119,7 @@ export function UniversityHero({ university: uni }: UniversityHeroProps) {
                     href={uni.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 text-white/70 hover:text-white text-sm transition-colors pt-2 border-t border-white/15"
+                    className="flex items-center gap-1.5 text-white/70 hover:text-white text-sm pt-2 border-t border-white/15"
                   >
                     <ExternalLink className="w-3.5 h-3.5" />
                     Official Website

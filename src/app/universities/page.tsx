@@ -105,7 +105,7 @@ export default function UniversitiesPage() {
                     <button
                       key={level}
                       onClick={() => setFilters(prev => ({ ...prev, level }))}
-                      className={`px-3 py-1 rounded-full text-xs font-medium transition-all ${
+                      className={`px-3 py-1 rounded-full text-xs font-medium ${
                         filters.level === level
                           ? 'bg-primary text-white'
                           : 'bg-bg text-gray-600 hover:text-primary'
@@ -145,7 +145,7 @@ export default function UniversitiesPage() {
                     <button
                       key={score}
                       onClick={() => setFilters(prev => ({ ...prev, minIELTS: score }))}
-                      className={`px-2.5 py-1 rounded-full text-xs font-medium transition-all ${
+                      className={`px-2.5 py-1 rounded-full text-xs font-medium ${
                         filters.minIELTS === score
                           ? 'bg-primary text-white'
                           : 'bg-bg text-gray-600 hover:text-primary'
@@ -172,7 +172,7 @@ export default function UniversitiesPage() {
 
               <button
                 onClick={() => setFilters({ country: 'All', level: 'All', maxBudget: 50000, minIELTS: 'Any', partnerOnly: false })}
-                className="text-xs text-muted hover:text-primary transition-colors"
+                className="text-xs text-muted hover:text-primary"
               >
                 Reset filters
               </button>
@@ -190,7 +190,7 @@ export default function UniversitiesPage() {
                 {comparedSlugs.length > 0 && (
                   <button
                     onClick={() => setShowCompareModal(true)}
-                    className="flex items-center gap-1.5 text-sm font-semibold text-primary bg-primary/10 px-3 py-1.5 rounded-lg hover:bg-primary/20 transition-colors"
+                    className="flex items-center gap-1.5 text-sm font-semibold text-primary bg-primary/10 px-3 py-1.5 rounded-lg hover:bg-primary/20"
                   >
                     <GitCompare className="w-4 h-4" />
                     Compare ({comparedSlugs.length})
@@ -199,14 +199,14 @@ export default function UniversitiesPage() {
                 <div className="flex items-center gap-1 bg-bg rounded-lg p-1">
                   <button
                     onClick={() => setView('grid')}
-                    className={`p-1.5 rounded-md transition-colors ${view === 'grid' ? 'bg-white shadow-sm text-primary' : 'text-muted hover:text-primary'}`}
+                    className={`p-1.5 rounded-md ${view === 'grid' ? 'bg-white shadow-sm text-primary' : 'text-muted hover:text-primary'}`}
                     aria-label="Grid view"
                   >
                     <Grid className="w-4 h-4" />
                   </button>
                   <button
                     onClick={() => setView('list')}
-                    className={`p-1.5 rounded-md transition-colors ${view === 'list' ? 'bg-white shadow-sm text-primary' : 'text-muted hover:text-primary'}`}
+                    className={`p-1.5 rounded-md ${view === 'list' ? 'bg-white shadow-sm text-primary' : 'text-muted hover:text-primary'}`}
                     aria-label="List view"
                   >
                     <List className="w-4 h-4" />
@@ -258,7 +258,7 @@ export default function UniversitiesPage() {
           <div className="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto" onClick={e => e.stopPropagation()}>
             <div className="flex items-center justify-between p-6 border-b border-border">
               <h2 className="font-heading font-bold text-xl">University Comparison</h2>
-              <button onClick={() => setShowCompareModal(false)} className="p-2 hover:bg-bg rounded-lg transition-colors">
+              <button onClick={() => setShowCompareModal(false)} className="p-2 hover:bg-bg rounded-lg">
                 <X className="w-5 h-5 text-muted" />
               </button>
             </div>
@@ -302,7 +302,7 @@ export default function UniversitiesPage() {
                   <a
                     key={uni.slug}
                     href={`/universities/${uni.slug}`}
-                    className="flex-1 max-w-xs text-center px-4 py-2.5 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover transition-colors text-sm"
+                    className="flex-1 max-w-xs text-center px-4 py-2.5 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover text-sm"
                   >
                     View {uni.name.split(' ')[0]}
                   </a>

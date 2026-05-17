@@ -43,7 +43,7 @@ export default function BlogPage() {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
+                className={`px-4 py-2 rounded-full text-sm font-medium ${
                   activeCategory === cat
                     ? 'bg-primary text-white'
                     : 'bg-white border border-border text-gray-600 hover:border-primary/40'

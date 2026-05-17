@@ -17,12 +17,12 @@ interface AccordionItemProps {
 
 function AccordionItem({ item, isOpen, onToggle }: AccordionItemProps) {
   return (
-    <div className="border border-border rounded-xl overflow-hidden">
+    <div className="border border-gray-200 rounded-lg overflow-hidden">
       <button
         onClick={onToggle}
         className={cn(
-          'w-full flex items-center justify-between gap-4 px-6 py-4 text-left transition-colors duration-200',
-          isOpen ? 'bg-primary/5' : 'bg-white hover:bg-gray-50'
+          'w-full flex items-center justify-between gap-4 px-5 py-4 text-left',
+          isOpen ? 'bg-gray-50' : 'bg-white hover:bg-gray-50'
         )}
         aria-expanded={isOpen}
       >
@@ -35,16 +35,11 @@ function AccordionItem({ item, isOpen, onToggle }: AccordionItemProps) {
           )}
         </span>
       </button>
-      <div
-        className={cn(
-          'overflow-hidden transition-all duration-300',
-          isOpen ? 'max-h-96' : 'max-h-0'
-        )}
-      >
-        <div className="px-6 pb-5 pt-2 text-sm text-muted leading-relaxed border-t border-border bg-white">
+      {isOpen && (
+        <div className="px-5 pb-4 pt-3 text-sm text-gray-600 leading-relaxed border-t border-gray-100 bg-white">
           {item.answer}
         </div>
-      </div>
+      )}
     </div>
   );
 }
@@ -69,7 +64,7 @@ export function Accordion({ items, allowMultiple = false, className }: Accordion
   };
 
   return (
-    <div className={cn('flex flex-col gap-3', className)}>
+    <div className={cn('flex flex-col gap-2', className)}>
       {items.map((item, index) => (
         <AccordionItem
           key={index}

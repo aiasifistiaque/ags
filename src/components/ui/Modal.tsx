@@ -56,7 +56,7 @@ export function Modal({ isOpen, onClose, title, children, maxWidth = 'md' }: Mod
           {title && <h2 className="text-xl font-bold font-heading text-gray-900">{title}</h2>}
           <button
             onClick={onClose}
-            className="ml-auto flex items-center justify-center w-8 h-8 rounded-full hover:bg-gray-100 transition-colors"
+            className="ml-auto flex items-center justify-center w-8 h-8 rounded-full hover:bg-gray-100"
             aria-label="Close modal"
           >
             <X className="w-4 h-4 text-muted" />

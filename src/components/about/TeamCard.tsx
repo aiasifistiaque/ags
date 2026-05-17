@@ -8,7 +8,7 @@ interface TeamCardProps {
 
 export function TeamCard({ name, title, specializations, initials, color = '#0A5C36' }: TeamCardProps) {
   return (
-    <div className="bg-white rounded-2xl border border-border p-6 text-center hover:shadow-md transition-all">
+    <div className="bg-white rounded-2xl border border-border p-6 text-center">
       {/* Avatar */}
       <div
         className="w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center text-white font-heading font-bold text-2xl"

@@ -13,14 +13,14 @@ export function CountryCard({ country, variant = 'grid' }: CountryCardProps) {
     return (
       <Link
         href={`/countries/${country.slug}`}
-        className="flex items-center gap-3 p-3 rounded-xl hover:bg-bg transition-colors group"
+        className="flex items-center gap-3 p-3 rounded-xl hover:bg-bg group"
       >
         <span className="text-2xl">{country.flagEmoji}</span>
         <div className="flex-1 min-w-0">
           <p className="font-semibold text-sm text-gray-900 truncate">{country.name}</p>
           <p className="text-xs text-muted">{country.visaSuccessRate}% visa success</p>
         </div>
-        <ArrowRight className="w-4 h-4 text-muted group-hover:text-primary transition-colors flex-shrink-0" />
+        <ArrowRight className="w-4 h-4 text-muted group-hover:text-primary flex-shrink-0" />
       </Link>
     );
   }
@@ -29,7 +29,7 @@ export function CountryCard({ country, variant = 'grid' }: CountryCardProps) {
     return (
       <Link
         href={`/countries/${country.slug}`}
-        className="block flex-shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-border hover:shadow-md hover:border-primary/30 transition-all group"
+        className="block flex-shrink-0 w-64 bg-white rounded-2xl overflow-hidden shadow-sm border border-border hover:border-primary/30 group"
       >
         <div
           className="h-36 relative flex items-end p-4"
@@ -80,7 +80,7 @@ export function CountryCard({ country, variant = 'grid' }: CountryCardProps) {
       href={`/countries/${country.slug}`}
       className={cn(
         'block bg-white rounded-2xl overflow-hidden border border-border',
-        'hover:shadow-lg hover:border-primary/30 transition-all duration-300 group'
+        'hover:shadow-lg hover:border-primary/30 group'
       )}
     >
       {/* Hero image */}
@@ -115,7 +115,7 @@ export function CountryCard({ country, variant = 'grid' }: CountryCardProps) {
           </div>
           <div className="w-full bg-gray-100 rounded-full h-2">
             <div
-              className="bg-primary rounded-full h-2 transition-all duration-700"
+              className="bg-primary rounded-full h-2 duration-700"
               style={{ width: `${country.visaSuccessRate}%` }}
             />
           </div>
@@ -156,7 +156,7 @@ export function CountryCard({ country, variant = 'grid' }: CountryCardProps) {
         {/* CTA */}
         <div className="flex items-center justify-between">
           <span className="text-xs text-muted">{country.universities.length} partner universities</span>
-          <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary group-hover:gap-2 transition-all">
+          <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary group-hover:gap-2">
             Explore <ArrowRight className="w-4 h-4" />
           </span>
         </div>

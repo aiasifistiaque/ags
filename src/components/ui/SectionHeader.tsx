@@ -20,13 +20,13 @@ export function SectionHeader({
   return (
     <div className={cn(align === 'center' ? 'text-center' : 'text-left', className)}>
       {eyebrow && (
-        <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">
+        <p className="text-primary font-semibold text-xs uppercase tracking-widest mb-3">
           {eyebrow}
         </p>
       )}
       <h2
         className={cn(
-          'font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight',
+          'font-heading text-3xl md:text-4xl font-bold text-gray-900 leading-tight',
           headingClassName
         )}
       >
@@ -35,7 +35,7 @@ export function SectionHeader({
       {subheading && (
         <p
           className={cn(
-            'mt-4 text-muted text-base md:text-lg leading-relaxed',
+            'mt-4 text-gray-500 text-base leading-relaxed',
             align === 'center' ? 'mx-auto max-w-2xl' : ''
           )}
         >

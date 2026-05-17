@@ -7,7 +7,7 @@ interface SuccessStoryCardProps {
 
 export function SuccessStoryCard({ testimonial }: SuccessStoryCardProps) {
   return (
-    <div className="bg-white rounded-2xl border border-border overflow-hidden hover:shadow-md transition-all group">
+    <div className="bg-white rounded-2xl border border-border overflow-hidden group">
       {/* Country accent top bar */}
       <div className="h-1.5 bg-primary" />
 

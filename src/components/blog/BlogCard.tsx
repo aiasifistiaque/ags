@@ -13,7 +13,7 @@ export function BlogCard({ post, variant = 'grid' }: BlogCardProps) {
     return (
       <Link
         href={`/blog/${post.slug}`}
-        className="block bg-white rounded-2xl overflow-hidden border border-border hover:shadow-lg transition-all group"
+        className="block bg-white rounded-2xl overflow-hidden border border-border group"
       >
         <div
           className="h-64 relative"
@@ -48,7 +48,7 @@ export function BlogCard({ post, variant = 'grid' }: BlogCardProps) {
     return (
       <Link
         href={`/blog/${post.slug}`}
-        className="flex gap-4 bg-white rounded-xl border border-border p-4 hover:border-primary/30 hover:shadow-md transition-all group"
+        className="flex gap-4 bg-white rounded-xl border border-border p-4 hover:border-primary/30 group"
       >
         <div
           className="w-24 h-20 rounded-lg flex-shrink-0"
@@ -60,7 +60,7 @@ export function BlogCard({ post, variant = 'grid' }: BlogCardProps) {
         />
         <div className="min-w-0">
           <span className="text-xs font-medium text-accent">{post.category}</span>
-          <h3 className="font-semibold text-gray-900 text-sm leading-tight mt-0.5 mb-1 line-clamp-2 group-hover:text-primary transition-colors">
+          <h3 className="font-semibold text-gray-900 text-sm leading-tight mt-0.5 mb-1 line-clamp-2 group-hover:text-primary">
             {post.title}
           </h3>
           <div className="flex items-center gap-2 text-xs text-muted">
@@ -78,7 +78,7 @@ export function BlogCard({ post, variant = 'grid' }: BlogCardProps) {
     <Link
       href={`/blog/${post.slug}`}
       className={cn(
-        'block bg-white rounded-2xl overflow-hidden border border-border hover:shadow-md hover:border-primary/30 transition-all group'
+        'block bg-white rounded-2xl overflow-hidden border border-border hover:border-primary/30 group'
       )}
     >
       <div
@@ -96,7 +96,7 @@ export function BlogCard({ post, variant = 'grid' }: BlogCardProps) {
         </div>
       </div>
       <div className="p-5">
-        <h3 className="font-heading font-bold text-gray-900 text-base leading-tight mb-2 group-hover:text-primary transition-colors line-clamp-2">
+        <h3 className="font-heading font-bold text-gray-900 text-base leading-tight mb-2 group-hover:text-primary line-clamp-2">
           {post.title}
         </h3>
         <p className="text-sm text-muted line-clamp-2 mb-4">{post.excerpt}</p>

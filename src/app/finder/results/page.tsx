@@ -54,7 +54,7 @@ export default function FinderResultsPage() {
         {results.length > 0 ? (
           <div className="space-y-5">
             {results.map(({ university: uni, score, matchReasons }, i) => (
-              <div key={uni.slug} className="bg-white rounded-2xl border border-border overflow-hidden hover:border-primary/30 hover:shadow-md transition-all">
+              <div key={uni.slug} className="bg-white rounded-2xl border border-border overflow-hidden hover:border-primary/30">
                 <div className="flex flex-col sm:flex-row">
                   {/* Rank + match score */}
                   <div className="sm:w-24 bg-primary/5 flex sm:flex-col items-center justify-center gap-3 sm:gap-1 p-4 border-b sm:border-b-0 sm:border-r border-border">
@@ -119,13 +119,13 @@ export default function FinderResultsPage() {
                     <div className="flex gap-3">
                       <a
                         href={`/universities/${uni.slug}`}
-                        className="flex-1 text-center py-2.5 bg-primary text-white text-sm font-semibold rounded-xl hover:bg-primary-hover transition-colors"
+                        className="flex-1 text-center py-2.5 bg-primary text-white text-sm font-semibold rounded-xl hover:bg-primary-hover"
                       >
                         View University
                       </a>
                       <a
                         href={`/apply?university=${uni.slug}&country=${uni.countrySlug}`}
-                        className="flex-1 text-center py-2.5 bg-accent text-white text-sm font-semibold rounded-xl hover:bg-accent/90 transition-colors"
+                        className="flex-1 text-center py-2.5 bg-accent text-white text-sm font-semibold rounded-xl hover:bg-accent/90"
                       >
                         Apply Now
                       </a>
@@ -144,7 +144,7 @@ export default function FinderResultsPage() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover"
             >
               <MessageCircle className="w-5 h-5" />
               Talk to a Counsellor
@@ -156,7 +156,7 @@ export default function FinderResultsPage() {
         <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
           <button
             onClick={() => dispatch({ type: 'RESET' })}
-            className="flex items-center justify-center gap-2 px-6 py-3 border-2 border-border text-gray-700 font-semibold rounded-xl hover:border-primary hover:text-primary transition-colors"
+            className="flex items-center justify-center gap-2 px-6 py-3 border-2 border-border text-gray-700 font-semibold rounded-xl hover:border-primary hover:text-primary"
           >
             <RotateCcw className="w-4 h-4" />
             Retake Quiz
@@ -165,7 +165,7 @@ export default function FinderResultsPage() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover transition-colors"
+            className="flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-hover"
           >
             <MessageCircle className="w-4 h-4" />
             Book Free Consultation

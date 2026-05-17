@@ -46,7 +46,7 @@ export default function BlogPostPage({ params }: PageProps) {
       >
         <div className="absolute inset-0 flex items-end">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 pt-32 w-full">
-            <Link href="/blog" className="inline-flex items-center gap-1.5 text-white/80 hover:text-white text-sm mb-4 transition-colors">
+            <Link href="/blog" className="inline-flex items-center gap-1.5 text-white/80 hover:text-white text-sm mb-4">
               <ArrowLeft className="w-4 h-4" />
               Back to Blog
             </Link>
@@ -121,7 +121,7 @@ export default function BlogPostPage({ params }: PageProps) {
                   href={WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block text-center px-4 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-hover transition-colors"
+                  className="block text-center px-4 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-hover"
                 >
                   Chat on WhatsApp
                 </a>

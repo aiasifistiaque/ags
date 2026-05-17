@@ -33,7 +33,7 @@ export function Step7Intake() {
               key={intake.value}
               onClick={() => dispatch({ type: 'SET_ANSWER', payload: { intake: intake.value } })}
               className={cn(
-                'flex flex-col items-center gap-2 p-5 rounded-2xl border-2 text-center transition-all',
+                'flex flex-col items-center gap-2 p-5 rounded-2xl border-2 text-center',
                 isSelected
                   ? 'border-primary bg-primary/5'
                   : 'border-border bg-white hover:border-primary/40'

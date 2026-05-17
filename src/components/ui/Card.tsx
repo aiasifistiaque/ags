@@ -12,13 +12,13 @@ interface CardProps {
 
 const variantStyles: Record<CardVariant, string> = {
   default: 'bg-white shadow-sm',
-  elevated: 'bg-white shadow-lg hover:shadow-xl',
+  elevated: 'bg-white shadow-lg',
   bordered: 'bg-white border border-border hover:border-primary',
 };
 
 export function Card({ variant = 'default', className, children, href }: CardProps) {
   const base = cn(
-    'rounded-2xl transition-all duration-200',
+    'rounded-2xl',
     variantStyles[variant],
     href && 'cursor-pointer',
     className

@@ -45,7 +45,7 @@ export default function SuccessStoriesPage() {
               <button
                 key={country}
                 onClick={() => setActiveCountry(country)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
+                className={`px-4 py-2 rounded-full text-sm font-medium ${
                   activeCountry === country
                     ? 'bg-primary text-white'
                     : 'bg-white border border-border text-gray-600 hover:border-primary/40 hover:text-primary'
@@ -77,7 +77,7 @@ export default function SuccessStoriesPage() {
           </p>
           <a
             href="/apply"
-            className="inline-flex items-center gap-2 px-8 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90 transition-colors"
+            className="inline-flex items-center gap-2 px-8 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90"
           >
             Start Your Journey
           </a>

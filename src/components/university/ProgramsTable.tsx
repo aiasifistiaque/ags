@@ -27,7 +27,7 @@ export function ProgramsTable({ programs, currency }: ProgramsTableProps) {
           <button
             key={level}
             onClick={() => setActiveLevel(level)}
-            className={`px-4 py-1.5 rounded-full text-sm font-medium transition-all ${
+            className={`px-4 py-1.5 rounded-full text-sm font-medium ${
               activeLevel === level
                 ? 'bg-primary text-white'
                 : 'bg-bg text-gray-600 hover:text-primary'
@@ -56,7 +56,7 @@ export function ProgramsTable({ programs, currency }: ProgramsTableProps) {
           </thead>
           <tbody>
             {filtered.map((program, i) => (
-              <tr key={i} className="border-b border-border last:border-0 hover:bg-bg/50 transition-colors">
+              <tr key={i} className="border-b border-border last:border-0 hover:bg-bg/50">
                 <td className="px-4 py-3 font-medium text-gray-900">{program.name}</td>
                 <td className="px-4 py-3">
                   <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-medium ${

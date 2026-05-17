@@ -30,7 +30,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
             ref={ref}
             id={inputId}
             className={cn(
-              'w-full rounded-xl border bg-white px-4 py-3 text-sm text-gray-900 placeholder:text-muted transition-all duration-200',
+              'w-full rounded-xl border bg-white px-4 py-3 text-sm text-gray-900 placeholder:text-muted',
               'focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent',
               error ? 'border-red-400 focus:ring-red-400' : 'border-border hover:border-gray-300',
               leftIcon && 'pl-10',
