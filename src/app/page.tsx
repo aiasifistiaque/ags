@@ -5,6 +5,7 @@ import { HowItWorksSection } from '@/components/sections/home/HowItWorksSection'
 import { TopUniversitiesSection } from '@/components/sections/home/TopUniversitiesSection';
 import { CountriesCarousel } from '@/components/sections/home/CountriesCarousel';
 import { VideoSection } from '@/components/sections/home/VideoSection';
+import { FinderTeaser } from '@/components/sections/home/FinderTeaser';
 import { PhotoGallery } from '@/components/sections/home/PhotoGallery';
 import { WhyAGSSection } from '@/components/sections/home/WhyAGSSection';
 import { TestimonialsSection } from '@/components/sections/home/TestimonialsSection';
@@ -32,6 +33,7 @@ export default function HomePage() {
       <TopUniversitiesSection />
       <CountriesCarousel />
       <VideoSection />
+      <FinderTeaser />
       <PhotoGallery />
       <WhyAGSSection />
       <TestimonialsSection />

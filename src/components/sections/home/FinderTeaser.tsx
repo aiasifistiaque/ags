@@ -1,86 +1,123 @@
-'use client';
+import Link from 'next/link';
+import { ArrowRight, CheckCircle2, Clock, Star } from 'lucide-react';
 
-import { Sparkles, Target, Clock, CheckCircle } from 'lucide-react';
-import { Button } from '@/components/ui/Button';
-
-const benefits = [
-  'Personalised results based on your IELTS, GPA, and budget',
-  'See universities sorted by match percentage',
-  'Takes only 2 minutes to complete',
-  'Free — no email required',
+const BENEFITS = [
+  'Matched by IELTS score, GPA & budget',
+  'Results ranked by compatibility — highest first',
+  'Takes under 2 minutes · Free · No sign-up',
+  'Covers 40+ universities across 12 countries',
 ];
+
+const LEVELS = ["Bachelor's", "Master's", 'PhD', 'Foundation'];
 
 export function FinderTeaser() {
   return (
-    <section className="section-padding bg-[#F0F7F4]">
-      <div className="max-w-7xl mx-auto container-padding">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Left: Copy */}
+    <section className="py-12 md:py-16 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-10 xl:gap-16 items-center">
+
+          {/* Left — copy */}
           <div>
-            <span className="text-accent font-semibold text-sm uppercase tracking-widest mb-3 block">
-              Personalised for You
-            </span>
-            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-              Find Your Perfect
-              <span className="text-primary"> University Match</span>
+            <p className="label-tag">University Finder</p>
+            <h2 className="section-heading mb-4">
+              Find Your Perfect<br />University Match
             </h2>
-            <p className="text-muted text-lg leading-relaxed mb-8">
-              Answer 8 quick questions and our AI-powered finder instantly shows you the universities that best match your academic profile, budget, and career goals.
+            <p className="section-sub mb-7 max-w-md">
+              Answer 4 quick questions and our finder instantly shows the universities that best fit your academic profile, goals, and budget — ranked by how well they match you.
             </p>
+
             <ul className="space-y-3 mb-8">
-              {benefits.map((b, i) => (
-                <li key={i} className="flex items-center gap-3 text-gray-700">
-                  <CheckCircle className="w-5 h-5 text-primary flex-shrink-0" />
-                  <span className="text-sm">{b}</span>
+              {BENEFITS.map((b, i) => (
+                <li key={i} className="flex items-start gap-3 text-stone-700 text-[14px]">
+                  <CheckCircle2 className="w-4.5 h-4.5 text-accent flex-shrink-0 mt-0.5" />
+                  {b}
                 </li>
               ))}
             </ul>
-            <Button href="/finder" variant="primary" size="lg" leftIcon={<Sparkles className="w-5 h-5" />}>
-              Find My Best University
-            </Button>
+
+            <div className="flex flex-col sm:flex-row items-start gap-3">
+              <Link
+                href="/finder"
+                className="inline-flex items-center gap-2 bg-stone-900 text-white font-semibold text-sm px-7 py-3.5 rounded-lg hover:bg-stone-800"
+              >
+                Find My University Match <ArrowRight className="w-4 h-4" />
+              </Link>
+              <div className="flex items-center gap-1.5 text-stone-400 text-[13px] self-center">
+                <Star className="w-4 h-4 fill-accent text-accent" />
+                <span>Rated 4.9 by 500+ students</span>
+              </div>
+            </div>
           </div>
 
-          {/* Right: Mock Quiz Card */}
-          <div>
-            <div className="bg-white rounded-3xl shadow-xl border border-border p-8">
-              {/* Progress */}
-              <div className="flex items-center justify-between mb-6">
-                <span className="text-sm text-muted font-medium">Step 1 of 8</span>
+          {/* Right — static quiz preview */}
+          <div className="relative">
+            {/* Decorative background blob */}
+            <div className="absolute -inset-4 bg-stone-50 rounded-3xl -z-10" />
+
+            <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-6 sm:p-7">
+              {/* Step indicator */}
+              <div className="flex items-center justify-between mb-5">
+                <p className="text-[11px] font-semibold text-stone-400 uppercase tracking-[0.15em]">Step 1 of 4</p>
                 <div className="flex gap-1">
-                  {[...Array(8)].map((_, i) => (
+                  {[0, 1, 2, 3].map(i => (
                     <div
                       key={i}
-                      className={`h-1.5 rounded-full ${i === 0 ? 'w-8 bg-primary' : 'w-4 bg-gray-200'}`}
+                      className={`h-1.5 rounded-full ${i === 0 ? 'w-8 bg-stone-900' : 'w-4 bg-stone-200'}`}
                     />
                   ))}
                 </div>
               </div>
 
-              <h3 className="font-heading font-bold text-gray-900 text-xl mb-6">
+              <h3 className="font-heading font-bold text-stone-900 text-[18px] mb-5 leading-snug">
                 What level do you want to study?
               </h3>
 
-              <div className="grid grid-cols-2 gap-3 mb-6">
-                {['Bachelor\'s', 'Master\'s', 'PhD', 'Foundation'].map((level, i) => (
-                  <button
+              <div className="grid grid-cols-2 gap-2.5 mb-5">
+                {LEVELS.map((level, i) => (
+                  <div
                     key={level}
-                    className={`p-4 rounded-xl border-2 text-sm font-semibold hover:scale-[1.02] active:scale-[0.98] ${
+                    className={`px-4 py-3 rounded-xl border text-[13px] font-semibold text-center ${
                       i === 1
-                        ? 'border-primary bg-primary/5 text-primary'
-                        : 'border-border text-gray-700 hover:border-primary/40'
+                        ? 'border-stone-900 bg-stone-900 text-white'
+                        : 'border-stone-200 text-stone-600 bg-stone-50'
                     }`}
                   >
                     {level}
-                  </button>
+                  </div>
                 ))}
               </div>
 
-              <div className="flex items-center gap-2 text-muted text-xs">
-                <Target className="w-4 h-4" />
-                <span>Takes only 2 minutes</span>
-                <Clock className="w-4 h-4 ml-2" />
-                <span>Free, no sign-up needed</span>
+              {/* Match preview */}
+              <div className="border-t border-stone-100 pt-4">
+                <p className="text-[11px] font-semibold text-stone-400 uppercase tracking-[0.12em] mb-3">Top matches for Master&apos;s</p>
+                <div className="space-y-2">
+                  {[
+                    { name: 'MAHSA University', country: '🇲🇾', match: 97 },
+                    { name: 'Philips University', country: '🇨🇾', match: 91 },
+                    { name: "Robert Gordon Uni", country: '🇬🇧', match: 85 },
+                  ].map((u) => (
+                    <div key={u.name} className="flex items-center justify-between text-[13px]">
+                      <span className="flex items-center gap-1.5 text-stone-700 font-medium">
+                        {u.country} {u.name}
+                      </span>
+                      <span className="text-accent font-bold text-[12px]">{u.match}% match</span>
+                    </div>
+                  ))}
+                </div>
               </div>
+
+              {/* CTA inside card */}
+              <Link
+                href="/finder"
+                className="mt-5 flex items-center justify-center gap-2 w-full py-2.5 bg-accent text-white text-[13px] font-semibold rounded-lg hover:bg-accent-dark"
+              >
+                Start the Quiz <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+
+            {/* Floating badge */}
+            <div className="absolute -top-3 -right-3 bg-stone-900 text-white text-[11px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg">
+              <Clock className="w-3 h-3" /> 2 min quiz
             </div>
           </div>
         </div>
